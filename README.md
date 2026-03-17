@@ -4,9 +4,8 @@
 
 ---
 
-Estudante do 12.º ano de **Gestão e Programação de Sistemas Informáticos** na Escola Secundária Avelar Brotero.
-Com forte interesse em desenvolvimento de software — de aplicações desktop a jogos 3D.
-À procura de um estágio curricular onde possa crescer e contribuir num ambiente profissional real.
+Estudante do 12.º ano de Gestão e Programação de Sistemas Informáticos na Escola Secundária Avelar Brotero.
+Com forte interesse em desenvolvimento de software de aplicações desktop.
 
 ---
 
@@ -38,14 +37,6 @@ Implementação de funcionalidades CRUD (Criar, Ler, Atualizar, Apagar) para ges
 
 Site dinâmico com sistema de registo e autenticação de utilizadores via MySQL.
 Inclui um mini-jogo interativo construído com HTML5 Canvas, com lógica de colisão implementada em JavaScript.
-
----
-
-### 🎮 Jogo 3D em Unity
-> Unity 3D · C#
-
-Jogo 3D desenvolvido no motor Unity como projeto escolar/pessoal.
-Implementação de mecânicas de movimento, sistema de colisões e pontuação através de scripts em C#.
 
 ---
 
